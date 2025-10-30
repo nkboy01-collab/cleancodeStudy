@@ -1,11 +1,6 @@
 ### 2.의도를 분명히 하라
 
 ```java
-// 변경 전
-Order o = orderRepository.findById(id);
-
-// 변경 후
-Order orderDetail = orderRepository.findById(orderId);// 변경 전
 List<Order> l = orderRepository.findAllByCid(cid); 
 // ❌ 'l', 'cid' → 의미 추측 필요
 
